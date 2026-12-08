@@ -1,5 +1,5 @@
-val nettyVersion = "4.2.21.Final"
-val nettyTcNativeVersion = "2.0.86.Final"
+val nettyVersion = "4.2.22.Final"
+val nettyTcNativeVersion = "2.0.87.Final"
 
 lazy val benchmarkAppNetty = rootProject
   .enablePlugins(GatlingAutomatedScalafixPlugin, GatlingAutomatedScalafmtPlugin)
